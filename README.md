@@ -2,7 +2,7 @@
 
 > *Sampling at 2× the fun.*
 
-Somos un grupo de estudiantes de Ingeniería Electrónica (UNC) que se conoció cursando **Procesamiento Digital de Señales**. Acá juntamos los proyectos que vamos haciendo: software, firmware, hardware y todo lo que esté en el medio.
+Grupo de craks de ing electronica
 
 ## 🔭 Qué hacemos
 
