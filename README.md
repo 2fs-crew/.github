@@ -22,9 +22,9 @@ Grupo de craks de ing electronica
 
 ## 👥 Integrantes
 
-- [@usuario1](https://github.com/usuario1)
-- [@usuario2](https://github.com/usuario2)
-- [@usuario3](https://github.com/usuario3)
+- [@usuario1](https://github.com/CGR-X)
+- [@usuario2](https://github.com/marian1911)
+- [@usuario3](https://github.com/LisandroTesta1)
 
 ## 🧭 Cómo trabajamos
 
